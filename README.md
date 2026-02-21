@@ -2,7 +2,7 @@
 ## A Comprehensive Course for AI-Powered Development
 
 **Version:** 1.0  
-**Last Updated:** February 2025  
+**Last Updated:** February 2026
 **Estimated Time:** 15-20 hours  
 **Prerequisites:** Basic command line knowledge, familiarity with any programming language
 
