@@ -20,22 +20,20 @@ Claude Code is Anthropic's agentic coding tool that transforms how developers wr
 - ✅ Integrate with external systems via MCP
 - ✅ Deploy production-ready solutions
 
-### Course Structure
-```
-📁 claude-code-course/
-├── README.md (this file)
-├── module-01-intro/           # Getting started
-├── module-02-core-concepts/   # Fundamentals
-├── module-03-basic-workflows/ # Daily usage patterns
-├── module-04-configuration/   # Customization
-├── module-05-advanced/        # Power features
-├── module-06-extensions/      # MCP, Hooks, Subagents
-├── module-07-projects/        # Real-world builds
-├── module-08-pro-tips/        # Expert techniques
-├── exercises/                 # Practice problems
-├── cheatsheet.md             # Quick reference
-└── resources.md              # Additional materials
-```
+### Course Navigation
+
+The lessons, exercises, and appendices are all in this README. Work through the modules in order and use the completion checklist to track your progress.
+
+1. [Introduction & Setup](#module-1-introduction--setup)
+2. [Core Concepts & CLI](#module-2-core-concepts--cli)
+3. [Basic Workflows](#module-3-basic-workflows)
+4. [Configuration & Customization](#module-4-configuration--customization)
+5. [Advanced Features](#module-5-advanced-features)
+6. [Extension Systems](#module-6-extension-systems)
+7. [Real-World Projects](#module-7-real-world-projects)
+8. [Pro Tips & Best Practices](#module-8-pro-tips--best-practices)
+
+[Quick reference](#appendix-a-quick-reference-cheatsheet) · [Troubleshooting](#appendix-b-troubleshooting) · [Completion checklist](#course-completion-checklist)
 
 ---
 
