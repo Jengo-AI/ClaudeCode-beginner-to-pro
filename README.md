@@ -22,7 +22,11 @@ Claude Code is Anthropic's agentic coding tool that transforms how developers wr
 
 ### Course Navigation
 
-The lessons, exercises, and appendices are all in this README. Work through the modules in order and use the completion checklist to track your progress.
+**New to Claude Code?** Start with [installation](#lesson-12-installation), then do the [setup check](#exercise-11-setup-check) before moving to Module 2.
+
+**Already set up?** Jump to [the first practice workflow](#module-3-basic-workflows), or [choose a project](#exercise-71-choose-your-project).
+
+Use the module list below for the full course.
 
 1. [Introduction & Setup](#module-1-introduction--setup)
 2. [Core Concepts & CLI](#module-2-core-concepts--cli)
